@@ -1,43 +1,8 @@
 {
   "username": "shreyanshmishra8899-lab",
-  "generated_at": "2026-12-12T22:01:58Z",
+  "generated_at": "2026-12-13T21:25:15Z",
   "source": "html",
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1857,11 +1822,16 @@
       "date": "2026-12-12",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "level": 0
     }
   ],
   "stats": {
     "total_contributions": 87,
-    "current_streak_days": 2,
+    "current_streak_days": 0,
     "longest_streak_days": 2,
     "best_day": {
       "date": "2026-04-01",
