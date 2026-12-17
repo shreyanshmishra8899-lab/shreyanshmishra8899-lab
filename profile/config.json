@@ -1,0 +1,44 @@
+{
+  "username": "shreyanshmishra8899-lab",
+  "name": "SHREYANS",
+  "role": "AI/ML engineer building RAG and agentic LLM systems",
+  "location": "Your City, Country",
+  "photo": "profile/photo.png",
+  "faceCrop": { "left": 240, "top": 50, "width": 400, "height": 400 },
+  "about": [
+    { "message": "building: this profile README as animated squares", "date": "today" },
+    { "message": "learning: multi-agent systems and LLM evaluation", "date": "this week" },
+    { "message": "shipped: a retrieval-augmented generation project", "date": "last month" },
+    { "message": "init: wrote my first line of code", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "SQL", "fallback": "database" },
+    { "name": "PyTorch", "icon": "siPytorch" },
+    { "name": "TensorFlow", "icon": "siTensorflow" },
+    { "name": "Scikit-learn", "icon": "siScikitlearn" },
+    { "name": "Transformers", "icon": "siHuggingface" },
+    { "name": "LangChain", "icon": "siLangchain" },
+    { "name": "OpenCV", "icon": "siOpencv" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "pgvector", "icon": "siPostgresql" },
+    { "name": "Ollama", "icon": "siOllama" },
+    { "name": "Gemini", "icon": "siGooglegemini" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "GitHub", "icon": "siGithub" }
+  ],
+  "projects": [
+    { "name": "project-one", "url": "https://github.com/shreyanshmishra8899-lab/project-one", "description": "Replace this with one sentence about the repo.", "language": "Python", "tags": ["rag", "llm"] },
+    { "name": "project-two", "url": "https://github.com/shreyanshmishra8899-lab/project-two", "description": "Replace this with one sentence about the repo.", "language": "Python", "tags": ["ml", "data"] },
+    { "name": "project-three", "url": "https://github.com/shreyanshmishra8899-lab/project-three", "description": "Replace this with one sentence about the repo.", "language": "C++", "tags": ["dsa", "cli"] },
+    { "name": "project-four", "url": "https://github.com/shreyanshmishra8899-lab/project-four", "description": "Replace this with one sentence about the repo.", "language": "Python", "tags": ["api", "agents", "llm"] }
+  ],
+  "links": [
+    { "label": "Instagram", "handle": "@your_handle", "url": "https://instagram.com/your_handle", "icon": "siInstagram" },
+    { "label": "GitHub", "handle": "shreyanshmishra8899-lab", "url": "https://github.com/shreyanshmishra8899-lab", "icon": "siGithub" },
+    { "label": "LinkedIn", "handle": "in/your-handle", "url": "https://www.linkedin.com/in/your-handle", "fallback": "linkedin" },
+    { "label": "Email", "handle": "you@example.com", "url": "mailto:you@example.com", "fallback": "mail" }
+  ]
+}

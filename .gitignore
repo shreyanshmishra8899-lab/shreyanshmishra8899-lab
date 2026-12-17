@@ -1,25 +1,6 @@
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-*.egg-info/
-
-# Caches / model downloads
-.cache/
-.u2net/
-*.onnx
-
-# Temporary / intermediate image artifacts
-*-prepped.png
-*-prepped.jpg
-*.tmp.png
-source-prepped.*
-tmp/
-scratch/
-
-# Secrets / local env
-.env
+# Node
+node_modules/
+profile/data/
 
 # Editor / OS
 .DS_Store
@@ -27,7 +8,9 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Test artifacts
+# Old local leftovers
+.venv/
 .pytest_cache/
-.coverage
-htmlcov/
+source-prepped.*
+__pycache__/
+*.pyc
