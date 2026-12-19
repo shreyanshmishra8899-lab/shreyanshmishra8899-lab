@@ -2,7 +2,7 @@
   "username": "shreyanshmishra8899-lab",
   "name": "SHREYANS",
   "role": "AI/ML engineer building RAG and agentic LLM systems",
-  "location": "Your City, Country",
+  "location": "Bhopal, India",
   "photo": "profile/photo.png",
   "faceCrop": { "left": 240, "top": 50, "width": 400, "height": 400 },
   "about": [
@@ -30,15 +30,14 @@
     { "name": "GitHub", "icon": "siGithub" }
   ],
   "projects": [
-    { "name": "project-one", "url": "https://github.com/shreyanshmishra8899-lab/project-one", "description": "Replace this with one sentence about the repo.", "language": "Python", "tags": ["rag", "llm"] },
-    { "name": "project-two", "url": "https://github.com/shreyanshmishra8899-lab/project-two", "description": "Replace this with one sentence about the repo.", "language": "Python", "tags": ["ml", "data"] },
-    { "name": "project-three", "url": "https://github.com/shreyanshmishra8899-lab/project-three", "description": "Replace this with one sentence about the repo.", "language": "C++", "tags": ["dsa", "cli"] },
-    { "name": "project-four", "url": "https://github.com/shreyanshmishra8899-lab/project-four", "description": "Replace this with one sentence about the repo.", "language": "Python", "tags": ["api", "agents", "llm"] }
+    { "name": "project-one", "url": "https://github.com/shreyanshmishra8899-lab/mphc_agent", "description": "This is a petition generating agentic system for MP High Court using RAG and LLM technologies", "language": "Python", "tags": ["rag", "llm"] },
+    { "name": "project-two", "url": "https://github.com/shreyanshmishra8899-lab/glaucoma-model", "description": "A machine learning model for detecting glaucoma from OCT images", "language": "Python", "tags": ["DL", "CNN"] },
+    { "name": "project-three", "url": "https://github.com/shreyanshmishra8899-lab/IPL-score-prediction-using-deep-learning", "description": "A deep learning model for predicting IPL match scores", "language": "Python", "tags": ["DL", "LSTM"] },
+    { "name": "project-four", "url": "https://github.com/shreyanshmishra8899-lab/expense_tracker_mcp", "description": "This MCP server tracks expenses and maintains a record on host.", "language": "Python", "tags": ["MCP", "Claude"] }
   ],
   "links": [
-    { "label": "Instagram", "handle": "@your_handle", "url": "https://instagram.com/your_handle", "icon": "siInstagram" },
     { "label": "GitHub", "handle": "shreyanshmishra8899-lab", "url": "https://github.com/shreyanshmishra8899-lab", "icon": "siGithub" },
-    { "label": "LinkedIn", "handle": "in/your-handle", "url": "https://www.linkedin.com/in/your-handle", "fallback": "linkedin" },
-    { "label": "Email", "handle": "you@example.com", "url": "mailto:you@example.com", "fallback": "mail" }
+    { "label": "LinkedIn", "handle": "Shreyansh Mishra", "url": "https://www.linkedin.com/in/shreyansh-mishra-56332328a/", "fallback": "linkedin" },
+    { "label": "Email", "handle": "shreyanshmishra8899@gmail.com", "url": "mailto:shreyanshmishra8899@gmail.com", "fallback": "mail" }
   ]
 }
