@@ -18,24 +18,26 @@ export function header(cfg, theme, grid) {
   });
 
   // Name: 5x7 pixel font on a grid of squares that starts as a random contribution graph.
-  const name = layoutText(cfg.name.slice(0, 8));
-  const COLS = 48, ROWS = 13, gp = 16, gx = 460, gy = 36, off = 3;
+  const name = layoutText(cfg.name);
+  // Squares shrink for long names so the whole name fits in the same area.
+  const COLS = Math.max(48, name.cols + 2), gp = Math.min(16, 768 / COLS), sq = gp - 3;
+  const ROWS = Math.round(208 / gp), gx = 460, gy = 36, off = Math.floor((ROWS - 7) / 2);
   const rnd = mulberry32(hashSeed(cfg.username));
   const cell = [];
   for (let c = 0; c < COLS; c++) for (let r = 0; r < ROWS; r++) {
     const v = rnd(), lvl = v < 0.45 ? 0 : v < 0.75 ? 1 : v < 0.93 ? 2 : 3;
-    S.add(S.rect(gx + c * gp, gy + r * gp, 13, 13, theme.ramp[lvl], { rx: 2.5, cls: `pop ${S.d(c * 0.035 + rnd() * 0.3)}` }));
+    S.add(S.rect(gx + c * gp, gy + r * gp, sq, sq, theme.ramp[lvl], { rx: 2.5, cls: `pop ${S.d(c * 0.035 + rnd() * 0.3)}` }));
     cell.push([c, r]);
   }
   const top = theme.ramp[4];
   for (const key of name.lit) {
     const [c, r] = key.split(',').map(Number), cc = c + 1, rr = r + off;
     const x = gx + cc * gp, y = gy + rr * gp;
-    S.add(S.rect(x, y, 13, 13, top, { rx: 2.5, cls: `lit ${S.d(2 + cc * 0.07)}` }));
+    S.add(S.rect(x, y, sq, sq, top, { rx: 2.5, cls: `lit ${S.d(2 + cc * 0.07)}` }));
   }
   for (const key of name.lit) {
     const [c, r] = key.split(',').map(Number), cc = c + 1, rr = r + off;
-    S.add(S.rect(gx + cc * gp, gy + rr * gp, 13, 13, theme.sweep, { rx: 2.5, cls: `sweep ${S.d(6 + cc * 0.06 + rr * 0.03)}` }));
+    S.add(S.rect(gx + cc * gp, gy + rr * gp, sq, sq, theme.sweep, { rx: 2.5, cls: `sweep ${S.d(6 + cc * 0.06 + rr * 0.03)}` }));
   }
   const ty = gy + ROWS * gp + 44;
   S.add(S.text(gx, ty, cfg.role, { size: 22, cls: `fade ${S.d(2.2)}` }));
